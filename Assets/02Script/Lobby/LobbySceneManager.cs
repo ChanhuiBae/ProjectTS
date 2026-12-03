@@ -65,10 +65,10 @@ public class LobbySceneManager : MonoBehaviour
         switch (interaction)
         {
             case Interaction_Type.Armory:
-                nameText.text = "¹«±â°í";
+                nameText.text = "ë¬´ê¸°ê³ ";
                 break;
             case Interaction_Type.Mission:
-                nameText.text = "¿ìÁÖ Áöµµ";
+                nameText.text = "ë¯¸ì…˜ ìˆ˜ì£¼";
                 break;
         }
     }

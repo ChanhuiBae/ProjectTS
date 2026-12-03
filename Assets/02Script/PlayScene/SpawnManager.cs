@@ -97,10 +97,7 @@ public class SpawnManager : MonoBehaviour
         {
             GameManager.Inst.CurrentCreatrue++;
         }
-        if(GameManager.Inst.CurrentCreatrue - GameManager.Inst.KillCount > 120)
-        {
-            GameManager.Inst.menuManager.SetReward(false);
-        }
+      
         Creture creature;
 
         creature = pool.GetFromPool<Creture>(num);
@@ -167,7 +164,7 @@ public class SpawnManager : MonoBehaviour
             Spawn(3, 1000, CretureType.Normal);
             yield return YieldInstructionCache.WaitForSeconds(0.33f);
         }
-        //00ºÐ 44ÃÊ
+        //00ï¿½ï¿½ 44ï¿½ï¿½
         yield return YieldInstructionCache.WaitForSeconds(1f);
         for (int i = 0; i < 132; i++)
         {
@@ -178,7 +175,7 @@ public class SpawnManager : MonoBehaviour
             }
             yield return YieldInstructionCache.WaitForSeconds(0.33f);
         }
-        //01ºÐ 29ÃÊ
+        //01ï¿½ï¿½ 29ï¿½ï¿½
         yield return YieldInstructionCache.WaitForSeconds(1f);
         for(int i = 0; i < 29; i++)
         {
@@ -189,7 +186,7 @@ public class SpawnManager : MonoBehaviour
             }
             yield return YieldInstructionCache.WaitForSeconds(1f);
         }
-        //01ºÐ 59ÃÊ
+        //01ï¿½ï¿½ 59ï¿½ï¿½
         yield return YieldInstructionCache.WaitForSeconds(1f);
         for (int i = 0; i < 118; i++)
         {
@@ -205,14 +202,14 @@ public class SpawnManager : MonoBehaviour
             }
             yield return YieldInstructionCache.WaitForSeconds(0.5f);
         }
-        //02ºÐ 59ÃÊ
+        //02ï¿½ï¿½ 59ï¿½ï¿½
         yield return YieldInstructionCache.WaitForSeconds(1f);
         for (int i = 0; i < 236; i++)
         {
             Spawn(3, 1000, CretureType.Normal);
             yield return YieldInstructionCache.WaitForSeconds(0.25f);
         }
-        //03ºÐ 59ÃÊ
+        //03ï¿½ï¿½ 59ï¿½ï¿½
         yield return YieldInstructionCache.WaitForSeconds(1f);
         for (int i = 0; i < 885; i++)
         {
@@ -226,7 +223,7 @@ public class SpawnManager : MonoBehaviour
             }
             yield return YieldInstructionCache.WaitForSeconds(0.066f);
         }
-        //04ºÐ 59ÃÊ
+        //04ï¿½ï¿½ 59ï¿½ï¿½
         yield return YieldInstructionCache.WaitForSeconds(1f);
         for (int i = 0; i < 132; i++)
         {
@@ -234,7 +231,7 @@ public class SpawnManager : MonoBehaviour
             Spawn(3, 1000, CretureType.Normal);
             yield return YieldInstructionCache.WaitForSeconds(0.33f);
         }
-        //5ºÐ 44ÃÊ
+        //5ï¿½ï¿½ 44ï¿½ï¿½
         yield return YieldInstructionCache.WaitForSeconds(1f);
         for (int i = 0; i < 132; i++)
         {
@@ -246,7 +243,7 @@ public class SpawnManager : MonoBehaviour
             }
             yield return YieldInstructionCache.WaitForSeconds(0.33f);
         }
-        //6ºÐ 29ÃÊ
+        //6ï¿½ï¿½ 29ï¿½ï¿½
         yield return YieldInstructionCache.WaitForSeconds(1f);
         for (int i = 0; i < 174; i++)
         {
@@ -261,7 +258,7 @@ public class SpawnManager : MonoBehaviour
             }
             yield return YieldInstructionCache.WaitForSeconds(0.17f);
         }
-        //6ºÐ 59ÃÊ
+        //6ï¿½ï¿½ 59ï¿½ï¿½
         yield return YieldInstructionCache.WaitForSeconds(1f);
         for (int i = 0; i < 236; i++)
         {
@@ -269,7 +266,7 @@ public class SpawnManager : MonoBehaviour
             Spawn(3, 1000, CretureType.Normal);
             yield return YieldInstructionCache.WaitForSeconds(0.25f);
         }
-        //7ºÐ 59ÃÊ
+        //7ï¿½ï¿½ 59ï¿½ï¿½
         yield return YieldInstructionCache.WaitForSeconds(1f);
         for (int i = 0; i < 708; i++)
         {
@@ -284,7 +281,7 @@ public class SpawnManager : MonoBehaviour
             }
             yield return YieldInstructionCache.WaitForSeconds(0.08f);
         }
-        //8ºÐ 59ÃÊ
+        //8ï¿½ï¿½ 59ï¿½ï¿½
         yield return YieldInstructionCache.WaitForSeconds(1f);
         for (int i = 0; i < 354; i++)
         {
@@ -301,7 +298,7 @@ public class SpawnManager : MonoBehaviour
             }
             yield return YieldInstructionCache.WaitForSeconds(0.17f);
         }
-        //9ºÐ 59ÃÊ
+        //9ï¿½ï¿½ 59ï¿½ï¿½
     }
 
     private IEnumerator SpawnBoss()
